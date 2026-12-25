@@ -6,8 +6,24 @@ icon: snap/gui/gitcomet.png
 summary: A fast native desktop client for Git
 description: |
   GitComet is a native Git client with commit history, staging, branching,
-  diffs and merge conflict resolution. Work with submodules, worktrees,
-  Git LFS and git-annex, and use the built-in terminal and theme support.
+  diffs and merge conflict resolution. Work with submodules, worktrees, Git
+  LFS and git-annex, and use the built-in terminal and themes.
+
+  **Getting started**
+
+  Open GitComet from your application menu and open a repository. Before your
+  first commit, set your Git name and email in the built-in terminal:
+
+     git config --global user.name "Your Name"
+     git config --global user.email "you@example.com"
+
+  **Access**
+
+  GitComet can open repositories in your home directory. Its terminal and Git
+  hooks can only run programs included in the snap. To use the SSH keys and
+  configuration in ~/.ssh, run:
+
+     sudo snap connect gitcomet:ssh-keys
 license: AGPL-3.0-only
 grade: stable
 confinement: strict
